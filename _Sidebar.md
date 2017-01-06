@@ -1,3 +1,3 @@
-Page 1
+[Page 1](https://github.com/LTMXcitrus/sentenceClassifier/wiki)
 
-Page 2
+[Page 2](https://github.com/LTMXcitrus/sentenceClassifier/wiki/Page_2)
